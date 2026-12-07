@@ -1,0 +1,76 @@
+{
+  "songs": [
+    {
+      "id": "passo_bem_solto",
+      "file": "passo_bem_solto.mp3",
+      "title": "ATLXS - PASSO BEM SOLTO (Slowed)",
+      "moods": ["hype", "aura", "chaotic", "dance", "funny", "gym", "sprint"],
+      "energy": "high",
+      "duration": 123.0,
+      "chill_loop": [0.0, 15.8],
+      "build_start": 15.8,
+      "drop_t": 18.0,
+      "groove_loop": [18.0, 53.0]
+    },
+    {
+      "id": "memphis_drift_phonk",
+      "file": "memphis_drift_phonk.mp3",
+      "title": "Atmospheric Synth to Memphis Phonk",
+      "moods": ["dramatic", "aura", "sports", "lockin", "hype"],
+      "energy": "medium-high",
+      "duration": 143.0,
+      "chill_loop": [0.0, 20.5],
+      "build_start": 18.5,
+      "drop_t": 21.0,
+      "groove_loop": [21.0, 65.0]
+    },
+    {
+      "id": "chill_phonk_groove",
+      "file": "chill_phonk_groove.mp3",
+      "title": "Smooth Chill Phonk / Hip-Hop Groove",
+      "moods": ["chill", "funny", "irl", "banter", "storytime"],
+      "energy": "low-medium",
+      "duration": 141.0,
+      "chill_loop": [0.0, 9.8],
+      "build_start": 7.5,
+      "drop_t": 10.0,
+      "groove_loop": [10.0, 65.0]
+    },
+    {
+      "id": "blue_yung_kai",
+      "file": "blue_yung_kai.mp3",
+      "title": "Yung Kai - Blue",
+      "moods": ["emotional", "wholesome", "family", "proud", "sad", "heartfelt"],
+      "energy": "low-medium",
+      "duration": 214.0,
+      "chill_loop": [0.0, 24.0],
+      "build_start": 22.0,
+      "drop_t": 25.0,
+      "groove_loop": [25.0, 95.0]
+    },
+    {
+      "id": "hymn_for_the_weekend",
+      "file": "hymn_for_the_weekend.mp3",
+      "title": "Coldplay - Hymn for the Weekend (Remix)",
+      "moods": ["betrayal", "comedy", "wwe", "revenge", "dramatic", "chaotic", "hype"],
+      "energy": "medium-high",
+      "duration": 238.0,
+      "chill_loop": [0.0, 28.0],
+      "build_start": 26.0,
+      "drop_t": 30.0,
+      "groove_loop": [30.0, 95.0]
+    },
+    {
+      "id": "hymn_piano_intro",
+      "file": "hymn_piano_intro.mp3",
+      "title": "Dramatic Piano Intro",
+      "moods": ["suspense", "piano", "buildup", "emotional"],
+      "energy": "low-medium",
+      "duration": 33.0,
+      "chill_loop": [0.0, 14.0],
+      "build_start": 12.0,
+      "drop_t": 15.0,
+      "groove_loop": [15.0, 32.0]
+    }
+  ]
+}
